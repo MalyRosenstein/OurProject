@@ -1,0 +1,17 @@
+# תיקיות קומפילציה - לא להעלות!
+[Bb]in/
+[Oo]bj/
+
+# קבצי הגדרות אישיים של VS
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+
+# קבצי הרצה
+*.exe
+*.dll
+*.pdb
+
+# הגדרות מקומיות של השרת
+appsettings.Development.json
